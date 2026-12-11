@@ -3,7 +3,7 @@
 Personal portfolio website showcasing my projects, skills, and background.
 
 ## Live Demo
-<!-- After enabling GitHub Pages: Settings > Pages > Deploy from branch: main / (root) -->
+
 - https://zahidiali1.github.io/My-Portfolio/
 
 ## Features
