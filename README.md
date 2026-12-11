@@ -22,4 +22,4 @@ Personal portfolio website showcasing my projects, skills, and background.
 ├── index.html
 ├── styles.css
 ├── AZ.svg
-└── Amsterdam/        # assets
+└── Amsterdam/        # assets and fonts
