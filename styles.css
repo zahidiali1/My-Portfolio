@@ -413,6 +413,15 @@ section:not(#welcome-section) {
   gap: 1.5rem;
 }
 
+.skill-sub {
+  font-size: 0.72rem;
+  color: var(--gray-light);
+  letter-spacing: 1px;
+  margin-top: -0.6rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.4;
+}
+
 .skill-card {
   background: var(--gray-dark);
   border: 1px solid rgba(255,255,255,0.07);
