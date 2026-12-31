@@ -416,6 +416,7 @@ section:not(#welcome-section) {
 .skill-sub {
   font-size: 0.72rem;
   color: var(--gray-light);
+  opacity: 0.5;
   letter-spacing: 1px;
   margin-top: -0.6rem;
   margin-bottom: 1.2rem;
